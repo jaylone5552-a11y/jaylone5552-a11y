@@ -1,5 +1,5 @@
 
-# Hey, I'm Jay Lone 👋
+# Hey, I'm Jimmy
 
 ### 🎓 Engineering Student • Data Science • ML • Deep Learning • NLP • MLOps
 

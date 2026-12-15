@@ -11,8 +11,8 @@
 - 🤖 Learning **Machine Learning & Data Science**
 - 💻 Building projects primarily with **Python and R**
 - 🧠 Improving **Machine Learning, Deep Learning, NLP, LLMs and MLOps**
-- ☁️ Exploring **Cloud, DevOps and AI Deployment**
-- 🎯 Goal: Build strong technical skills and create my own technology products.
+
+
 
 ---
 

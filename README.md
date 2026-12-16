@@ -7,10 +7,10 @@
 
 ## 🚀 About Me
 
-- 🎓 Engineering student specializing in **Data Science**
-- 🤖 Learning **Machine Learning & Data Science**
-- 💻 Building projects primarily with **Python and R**
-- 🧠 Improving **Machine Learning, Deep Learning, NLP, LLMs and MLOps**
+-  Engineering student specializing in **Data Science**
+-  Learning **Machine Learning & Data Science**
+-  Building projects primarily with **Python and R**
+-  Improving **Machine Learning, Deep Learning, NLP, LLMs and MLOps**
 
 
 
